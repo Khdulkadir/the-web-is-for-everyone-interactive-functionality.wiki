@@ -8,4 +8,4 @@
 
 [Testen](https://github.com/Khdulkadir/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen)
 
-[Reflectie](https://github.com/Khdulkadir/the-web-is-for-everyone-interactive-functionality/wiki/6.-Reflectie)
+[Feedback](https://github.com/Khdulkadir/the-web-is-for-everyone-interactive-functionality/wiki/6.-Feedback)
